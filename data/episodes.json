@@ -720,5 +720,18 @@
     "duration_sec": 328.2,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-11-29",
+    "column": "brief",
+    "title": "Energy Daily · 2026-11-29｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日候选动态中，AIDC与电力保障成为焦点：美国陆军开放9处基地土地招引“发电+数据中心”项目，要求电网停电后1小时内为基地提供后备电力、至少连续14天，纯数据中心方案不接受。储能方面，宿州4座10MW/40MWh电网侧储能EPCO中标候选人公示，合计40MW/160MWh，总投资约1.6亿元，运营期20年。绿电直连讨论给出CBAM碳价600元/吨下约0.312元/千瓦时碳合规溢价测算，单个200MW项目可避免CBAM证书成本7000万元以上。交通电动化方面，福特Fathom以结构式LFP电池支撑29,495美元起售价，LFP较NMC成本低20%-30%。海外风电方面，Juniper Green与NTPC签150MW风光混合PPA，PepsiCo罗马尼亚签10年vPPA对应约13GWh/年，印度CEA发布混装机组风电增容改造SOP。今日候选动态中无可核实的光伏新增项目，光伏板块如实少写。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-11-29.mp3",
+    "length": 1877183,
+    "duration_hms": "04:18",
+    "duration_sec": 258.2,
+    "image": null,
+    "wav_url": null
   }
 ]
