@@ -759,5 +759,18 @@
     "duration_sec": 414.4,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-03",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-03｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "本期核心：TotalEnergies与RWE将三个德国海上风电规划项目合并，形成约5GW的Windbostel集群；Shell与Vanguard海上风电签署15年购电协议，承接约690MW，项目总规模2.8GW，预计2028年首次发电。国内储能端，中国建筑三大储能项目EPC合计87.6亿元，山西长治屯留200MW/800MWh项目EPC计划总投资11亿元招标。政策端，北京提出推动固态电池等新型电池技术研发和示范应用，强化氢能基础设施；欧盟就CBAM扩围至钢铁和铝下游产品达成临时协议。制造与市场端，印度Alpex Solar 2.2GW G12R TOPCon电池厂投产；GlobalData称2025年中国占全球风电新增近四分之三，亚太年度新增预计趋平。数据中心方面，西班牙80%小时规则被指风险偏高，100MW站点或需约280MW/4小时电池和近600MW光伏。广州供电局累计投入超百亿元升级涉农电网并打造风光储氢微电网；蔚来与浙江高速能源交付首座合作换电站，浙江高速服务区累计建成114座换电站。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-03.mp3",
+    "length": 2581903,
+    "duration_hms": "06:15",
+    "duration_sec": 375.6,
+    "image": null,
+    "wav_url": null
   }
 ]
