@@ -772,5 +772,18 @@
     "duration_sec": 375.6,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-04",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-04｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日三条主线。一是海上风电项目与装备同步推进：Ossian浮式海上风电项目265台风机获建设与运营许可，但附带严格的海鸟保护补偿条件；英国Tidal Transit完成全球首例柴油转电动船员转运船改装并取证投运；Jan De Nul投运载缆2.8万吨的全球最大电缆敷设船Fleeming Jenkin，载缆量为同类船两倍。二是长时储能订单落地：宁德时代签下意大利近1GWh、9小时时长的大储订单，全站8个25MW/100MWh单元中1个采用半固态磷酸铁锂，占全站容量12.5%。三是国内政策与基础设施：十五五首批零碳运输走廊涉及17个省市、约1.11万公里、269座电动重卡充换电站，重点通道站点间距原则上不超过100公里；11月山东、宁夏、陕西、天津、长三角密集发布独立储能参与电力市场规则。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-04.mp3",
+    "length": 2448281,
+    "duration_hms": "05:53",
+    "duration_sec": 353.3,
+    "image": null,
+    "wav_url": null
   }
 ]
