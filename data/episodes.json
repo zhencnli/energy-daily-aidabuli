@@ -798,5 +798,18 @@
     "duration_sec": 548.9,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-06",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-06｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今天最集中的线索来自 AIDC。特朗普签署 BAAJA 法案，被称为数十年来最全面的联邦能源许可改革，意在加快输电与发电项目建设；但阻力没有消失：根据 MIT 研究的估算，数据中心用电带来的空气污染在 2023 年造成美国约 650 例过早死亡；新泽西 Vineland 三名居民就一座 300 兆瓦 AI 数据中心的昼夜噪音，起诉微软、Nebius 与 DataOne；英国 Anglian Water 以供水影响评估信息不足为由，反对一个 12 亿英镑的数据中心项目；另有研究称，近五分之一在运数据中心占用了曾用于农牧的土地。风电侧，IIM 报告预测 2026 年全球固定式海上风电新增装机有望达 35GW，行业平均 IRR 稳定在 8%–10%，中国整机及零部件全球份额约 30%。欧洲多点推进：EIB 为荷兰约 1GW 的 Zeevonk 海上风电一期提供 2.1 亿欧元融资，波兰 Tauron 把 2035 年储能目标上调至 3.2GW。国内储能仍在价格下行与「增收不增利」的竞争中；龙电华鑫上半年毛利 8.788 亿元、同比增 328.1%。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-06.mp3",
+    "length": 2877686,
+    "duration_hms": "07:04",
+    "duration_sec": 424.8,
+    "image": null,
+    "wav_url": null
   }
 ]
