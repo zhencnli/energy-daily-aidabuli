@@ -824,5 +824,18 @@
     "duration_sec": 404.6,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-08",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-08｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日最值得关注的是政策与贸易两条线：据彭博看到的草案，欧盟拟以关税、配额、最低价格和出口限制组合，降低对中国等高风险供应商的关键商品依赖，并考虑反制经济干预的新权力；印度NSEFI则提议600亿至700亿卢比激励计划，扶持本土光伏生产设备制造，因本土制造商对进口设备依赖度仍达70%-100%。国内地方规划密集落地：云南提出到2030年新能源装机占比超50%，“十五五”新增集中式新能源约3500万千瓦（光伏2000万、风电1500万），新型储能1200万千瓦以上；甘肃提出到2030年新型储能装机2000万千瓦。项目与资本面，Amazon在马来西亚签114MWac光伏+储能20年PPA、在印度签434MW可再生能源PPA；Canadian Solar三季度净亏损3.21亿美元，Recurrent Energy净营运亏损2.87亿美元。AIDC方面，电力可用性和交付时间正取代土地成为数据中心选址首要瓶颈。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-08.mp3",
+    "length": 2654696,
+    "duration_hms": "06:27",
+    "duration_sec": 387.7,
+    "image": null,
+    "wav_url": null
   }
 ]
