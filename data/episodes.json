@@ -837,5 +837,18 @@
     "duration_sec": 387.7,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-10",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-10｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日主线是欧盟在关键供应上降低对华依赖的举措接连出台：欧委会把永磁体与逆变器列为优先事项，同一天禁止向非OECD国家出口电池回收废料“黑粉”的措施正式生效。国内方面，国家电投阳江三山岛三项目首台金风科技GWH266-16.2MW机组完成吊装，项目离岸约90千米，被称为我国离岸最远的海上风电场。海外市场，国网巴电CPFL中标巴西史上首个储能招标，最终本地化中标规模217万千瓦；印度比哈尔邦就最高1吉瓦/年电解槽制造发出意向征集，Godawari New Energy 获印度国家银行217.5亿卢比信贷建20吉瓦时BESS工厂。AIDC方面，SpaceX 500亿美元亚利桑那超算园区获县批准，最终可能需6吉瓦电力、配24吉瓦时储能；谷歌、亚马逊、微软、Meta 承诺自建或购买足量清洁电力与储能，覆盖数据中心全天候用电。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-10.mp3",
+    "length": 2339164,
+    "duration_hms": "05:35",
+    "duration_sec": 335.2,
+    "image": null,
+    "wav_url": null
   }
 ]
