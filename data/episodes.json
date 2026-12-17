@@ -902,5 +902,18 @@
     "duration_sec": 324.4,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-17",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-17｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日主线仍是 AI 用电：PJM 警告明年夏季最热时段可能不得不对数据中心限电，以避免华盛顿都会区轮流停电；雪佛龙 Project Kilby 获德州空气许可，将为微软数据中心供电。Axios 援引 Occam Edge 称，截至11月中旬美国有130个数据中心燃气发电提案、合计191 GW，但74%的大型自备气电数据中心项目仍“卡住”。融资与制造端继续活跃：法兴银行2026年可再生能源融资增38%至73亿美元；Premier Energies 联手 Heliene 切入美国电池片制造；CLN Energy 拟在埃及投5000万美元建1 GWh 储能电池厂。另有 Fervo 获43亿美元 DOE 贷款承诺、上海2026年度新型储能奖励目录两个液流电池项目、欧洲电池中游2030年或达350亿欧元。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-17.mp3",
+    "length": 1730300,
+    "duration_hms": "03:53",
+    "duration_sec": 233.8,
+    "image": null,
+    "wav_url": null
   }
 ]
