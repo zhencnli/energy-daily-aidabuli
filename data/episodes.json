@@ -915,5 +915,18 @@
     "duration_sec": 233.8,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-18",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-18｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今天的主线是“电不够用”。美国最大电网运营商 PJM 警告，明年夏季高峰可能不得不临时切断数据中心用电以避免华盛顿都会区轮流停电；英国准备暂停新的并网报价，把大批发电与数据中心项目推到 2030 年代之后，微软此前已因并网延迟放弃埃塞克斯旗舰数据中心；FERC 则批准了为 Oracle—OpenAI 新墨西哥数据中心供气的 17.8 英里天然气管线。内华达研究显示，到 2036 年新增数据中心的年用电量可能接近该州 2024 年全年发电量，仅发电用水每年就约 70 亿加仑。储能融资与招标同步推进：Arevon 为加州 Daly City 的 250 兆瓦/1000 兆瓦时 Cormorant 项目完成 5.66 亿美元融资；新泽西第二轮授出五个项目、合计 1165 兆瓦输电侧储能，超过该州 1000 兆瓦目标。制造端，印度 Sudeep Advanced Materials 与古吉拉特邦签署 INR 1,200 crore 电池材料工厂 MoU，规划年产能 20 万吨；SolarMax 与 AI Solar Energy 成立控股合资进入美国组件制造，首个完整年度营收预期最高 1.2 亿美元。国内两部门下达可再生能源电力消纳责任权重指标；12 月 16 日电池级碳酸锂中间价 88,900 元/吨，单日上涨 2,050 元。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-18.mp3",
+    "length": 2424642,
+    "duration_hms": "05:49",
+    "duration_sec": 349.4,
+    "image": null,
+    "wav_url": null
   }
 ]
