@@ -928,5 +928,18 @@
     "duration_sec": 349.4,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-19",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-19｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日主线仍是政策与电网。美国海上风电争端升级：纽约等八个州就12.2亿美元回购、2.8 GW的RWE项目起诉联邦政府，这是纽约州第四起同类诉讼。印度同步收紧本土化：MNRE拟对光伏逆变器设ALMM，2027年12月起分阶段本土制造并设电网与网络安全合规；自2027年1月1日起，本土光伏电池强制范围扩大。算力与电网的博弈继续：德州批准让数据中心多付电网成本，美国最大区域电网运营商警告极端天气下或优先切数据中心负荷，风机驱动的漂浮式数据中心原型将赴挪威。储能端，华能清能院启动2027年度框架采购（标示8 GWh/4 GW/4 GW），ReNew与古吉拉特邦签约1300亿卢比MoU建2 GW项目并新增4 GW TOPCon电池产能。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-19.mp3",
+    "length": 2256282,
+    "duration_hms": "05:21",
+    "duration_sec": 321.4,
+    "image": null,
+    "wav_url": null
   }
 ]
