@@ -941,5 +941,18 @@
     "duration_sec": 321.4,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-20",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-20｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "印度是今天的主场：西孟加拉邦与 Adani 签署 2.5 GW 全天候可再生电力购电协议，集团同步宣布 5000 亿卢比投资；Prostarm 与美国 C4V 签下 2 GWh/年磷酸铁锂电芯技术预留协议，并锁定五年期电池包技术授权与供应安排。美国这边，众议员 Castor 与 Dingell 提出《Reclaiming the Solar Supply Chain Act》，拟用能源部赠款与贷款支持本土光伏建厂和改造；Bernstein 则提示印度屋顶光伏板块风险——补贴 2027 年 3 月到期，余电上网补偿从 35–55 美分/kWh 降至约 5–8 美分/kWh。AI 用电侧继续加码：现代汽车集团就新万金 AI 数据中心与光伏签投资协议；亚马逊有意在宾州 Beaver Valley 厂址布置最多 12 台 X-Energy 小堆、约 960 MW；德州 PUCT 新输电电价规则或抬高矿场与 AI 数据中心成本。澳洲 ARENA 同日批出 1450 万澳元给 FPR Energy 光热技术、2600 万澳元给 Janus 换电货运走廊。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-20.mp3",
+    "length": 2358047,
+    "duration_hms": "05:38",
+    "duration_sec": 338.3,
+    "image": null,
+    "wav_url": null
   }
 ]
