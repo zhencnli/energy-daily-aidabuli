@@ -954,5 +954,18 @@
     "duration_sec": 338.3,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-21",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-21｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "过去 24 小时（2026-12-20 08:00 — 2026-12-21 08:00 GMT）内可核实的有效新能源动态仅 1 条：中国会议营销网更新了 2027 乌兰察布国际风能展会的展品范围页面，涵盖并网型与离网型风力发电机组、风光互补发电系统、分布式风力发电系统及分布式发电与储能设备，配套设备与部件方面则列出叶片及相关材料，但该页面属展会预告信息，未披露装机、订单或投资数据。另一条候选为 Variety Australia 关于 John Farnham 致敬演唱会将于 2027 年在 Seven 频道首播的文娱新闻，与新能源行业无关，未予采用。今日不做凑数，如实少写。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-21.mp3",
+    "length": 1500102,
+    "duration_hms": "03:15",
+    "duration_sec": 195.5,
+    "image": null,
+    "wav_url": null
   }
 ]
