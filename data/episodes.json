@@ -980,5 +980,18 @@
     "duration_sec": 505.9,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-23",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-23｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日三条主线。一是算力用电正式进入政策主线：\"算电协同\"写入政府工作报告并纳入\"十五五\"规划纲要，国家枢纽节点新建数据中心绿电消费比例要求不低于80%，截至2026年2月全国已有84个绿电直连项目完成审批、新能源总装机3259万千瓦；浙江提出到2030年力争光伏装机超1亿千瓦，并探索布局算电协同项目。二是电力市场与设备同时承压：PJM容量拍卖收于预设上限337.82美元/MW-日，区域容量缺口扩大至16313MW；约翰霍普金斯研究警告高增长情景下2030年美国变压器或短缺近15%、电网支撑设备短缺近30%；DOE新网络安全规则若限制中国产逆变器、储能系统与变压器，或拖慢项目并推高电价。三是资产交易与项目落地不断：德州批准Vistra从Comanche Peak核电站向亚马逊数据中心供电1.2GW并附带紧急削减条件；Dominion与Lightshift签29.1MW、15年储能合同；加州70MW/300MWh的Zeta项目提前数月完工；Apollo以14.6亿美元接手壳牌所持Silicon Ranch少数股权。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-23.mp3",
+    "length": 2649218,
+    "duration_hms": "06:26",
+    "duration_sec": 386.8,
+    "image": null,
+    "wav_url": null
   }
 ]
