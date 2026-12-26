@@ -1019,5 +1019,18 @@
     "duration_sec": 366.5,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-26",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-26｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日候选以招标与项目条目为主，新闻性动态有限。技术侧：EPFL 与韩国庆尚国立大学、蔚山科学技术院发现新型钙钛矿电荷选择层，有望在提效的同时降低制造成本；同一实验室还用有机半导体制出可用于光伏与太阳能制氢的纳米颗粒。会议侧：第十期 Meet AI Compiler 今日在上海创智学院举行（13:30–18:10，现场限150人），华为、蔚来、TileAI、上海交大、中科院计算所等讲者聚焦超节点统一编程、异构推理与面向智能体的编译器优化。招标侧：TendersInfo Gulf 出现 250 MW/500 MWh 电池储能 EPC 条目，但详情页报错、业主与地点待核实；中国射阳港零碳园区 150 MW 渔光互补三期 10 MW 截止 2026-05-06；1.5 GW Kattegat 海上风电为 2023-01-16 发布的旧条目；瑞士停车场光伏、法国光伏加充电桩招标截止 2026-03-05；Ecowas BE3S 电池储能与同步项目等截止 2026-12-31。企业侧：Tepelen Group 就乌兹别克斯坦萨马尔罕 30 MW、霍诺博德 500 MW 光伏启动利益相关方磋商。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-26.mp3",
+    "length": 2818011,
+    "duration_hms": "06:54",
+    "duration_sec": 414.9,
+    "image": null,
+    "wav_url": null
   }
 ]
