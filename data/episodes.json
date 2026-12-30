@@ -1071,5 +1071,18 @@
     "duration_sec": 395.8,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-30",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-30｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日候选池噪音偏多，经核对时间与内容后可用仅 6 条。① 美国 WFEC 因 SPP 规则调整与会员系统负荷增长继续扩产：Hugo 厂址自 1982 年起服役，其发电组合已含超 1,000 兆瓦可再生能源项目（已投运或预计年底前投运）。② 《Journal of Energy Storage》第 182 卷刊出物理信息神经网络替代模型，可预测锂离子电芯锂浓度与端电压，支持跨化学体系迁移与在线持续学习（在线日期为 2026-09-22，属回捞旧文）。③ 本-古里安大学披露等离子体诱导二维 WS₂ 氧替换研究，观测到晶格形变、硫原子浓度下降与缺陷诱导发光。④ 台媒节目预告聚焦 CPO 共封装光学与台中潭子光学产业集群。⑤ GCRESGSE 2026 伊斯坦布尔会议征稿。⑥ 美国业主科普：联邦住宅清洁能源抵免为合格系统成本的 30%。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-30.mp3",
+    "length": 2681074,
+    "duration_hms": "06:32",
+    "duration_sec": 392.1,
+    "image": null,
+    "wav_url": null
   }
 ]
