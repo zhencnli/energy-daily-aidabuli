@@ -1084,5 +1084,18 @@
     "duration_sec": 392.1,
     "image": null,
     "wav_url": null
+  },
+  {
+    "date": "2026-12-31",
+    "column": "brief",
+    "title": "Energy Daily · 2026-12-31｜今日新能源头条",
+    "subtitle": "风电 · 光伏 · 储能 · AIDC · 新能源",
+    "summary": "今日主线有三：一是光伏三项强制性能耗国标将于2027年1月1日实施，机构预计满产下多晶硅约25%、单晶硅约30%、组件约20%落后产能有望出清；二是强制配储退出后，国家层面已建立电网侧独立储能容量电价机制，储能收益转向电能量套利、容量补偿与辅助服务；三是AI数据中心电源需求继续外溢，NRG与AI云巨头签下约1GW长期PPA并自建1.2GW燃气电站，总投资约32亿美元。国内方面，国华珠海高栏一500MW海上风电启动风机基础及安装招标；内蒙古提出2027年确保新增新能源装机3000万千瓦，并拓展绿电直连与算电协同。",
+    "url": "https://aili-1500638180.cos.ap-shanghai.myqcloud.com/energy-daily/audio/energydaily-2026-12-31.mp3",
+    "length": 1996246,
+    "duration_hms": "04:38",
+    "duration_sec": 278.1,
+    "image": null,
+    "wav_url": null
   }
 ]
